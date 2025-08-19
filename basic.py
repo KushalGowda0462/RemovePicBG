@@ -1,9 +1,12 @@
 from rembg import remove
 from PIL import Image
 import os
+from pathlib import Path
 
 input_folder = "Input_Images"
-output_folder = "Output_Images"
+output_folder = Path.home()/"Downloads/ output_folder_rembg"
+
+output_folder.mkdir(parents=True, exist_ok=True)
 
 for image in os.listdir(input_folder):
     if image.endswith((".jpg", ".jpeg", ".png")):
